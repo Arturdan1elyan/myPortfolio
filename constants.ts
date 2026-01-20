@@ -24,14 +24,20 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "2",
-    title: "Store",
+    title: "Taskflow",
     description:
-      "E-commerce demo app built with React, showcasing products, cart functionality, and responsive design.",
-    tags: ["Next.js", "typeScript", "Tailwind", "Context"],
+      "Modern Kanban app built with React, Vite, and Tailwind v4, featuring drag-and-drop (DND), Framer Motion animations, and responsive design.",
+    tags: [
+      "Vite",
+      "typeScript",
+      "@hello-pangea/dnd",
+      "Tailwind",
+      "framer-motion",
+    ],
     imageUrl:
-      "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800",
-    link: "https://store-beta-ivory-55.vercel.app/products",
-    github: "https://github.com/Arturdan1elyan/store",
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",
+    link: "https://taskflow-omega-jet.vercel.app/",
+    github: "https://github.com/Arturdan1elyan/taskflow",
   },
   {
     id: "3",
@@ -60,7 +66,7 @@ export const SKILLS: SkillData[] = [
   { name: "Git", category: "Tools", iconName: "Terminal" },
   { name: "GitHub", category: "Tools", iconName: "Github" },
   { name: "API Integration", category: "Tools", iconName: "Zap" },
-  { name: "Vite (basic)", category: "Tools", iconName: "Zap" },
+  { name: "Vite", category: "Tools", iconName: "Zap" },
 ];
 
 export const EXPERIENCES: Experience[] = [
